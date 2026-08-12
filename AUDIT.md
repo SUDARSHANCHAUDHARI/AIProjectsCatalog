@@ -1,21 +1,21 @@
 # AI Projects Category Audit
 
-Audit date: 2026-08-10
+Audit date: 2026-08-12
 
 ## Summary
 
-- Repositories: 79
-- Private: 48
+- Repositories: 80
+- Private: 49
 - Public: 31
 - Archived: 0
-- Root README present: 79/79
-- Local repositories with uncommitted changes: 68/79
+- Root README present: 80/80
+- Local repositories with uncommitted changes: 68/80
 
 ## Primary languages
 
 | Language | Repositories |
 |---|---:|
-| TypeScript | 61 |
+| TypeScript | 62 |
 | Python | 9 |
 | JavaScript | 3 |
 | Shell | 3 |

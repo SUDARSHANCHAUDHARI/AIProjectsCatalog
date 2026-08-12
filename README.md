@@ -1,6 +1,6 @@
 # AI Projects Catalog
 
-Private umbrella catalog for the **79** repositories in the SudarshanTechLabs **AI Projects** category.
+Private umbrella catalog for the **80** repositories in the SudarshanTechLabs **AI Projects** category.
 
 ## Repositories
 
@@ -40,6 +40,7 @@ Private umbrella catalog for the **79** repositories in the SudarshanTechLabs **
 | [MCPRegistry](https://github.com/SUDARSHANCHAUDHARI/MCPRegistry) | MCPRegistry — Curated registry and discovery tool for MCP servers | TypeScript | Public |
 | [MemoriesOfMyAgents](https://github.com/SUDARSHANCHAUDHARI/MemoriesOfMyAgents) | Personal archive of AI agent memories, prompts, workflow experiments, lessons learned, and durable notes from building with coding assistants and automation systems. | Python | Public |
 | [MemoryMesh](https://github.com/SUDARSHANCHAUDHARI/MemoryMesh) | Experimental memory layer for AI coding agents and personal knowledge systems, exploring how project notes, decisions, context, and retrieval can connect across tools. | TypeScript | Public |
+| [MergeWarden](https://github.com/SUDARSHANCHAUDHARI/MergeWarden) | Profile-aware GitHub PR housekeeping for Codex and Claude Code with guarded opening and merge policies. | TypeScript | Private |
 | [MockFrameStudio](https://github.com/SUDARSHANCHAUDHARI/MockFrameStudio) | AI-powered mockup generator for digital signage marketing | TypeScript | Private |
 | [MyLoop](https://github.com/SUDARSHANCHAUDHARI/MyLoop) | Runnable Loop Engineering for Claude Code — scheduled, stateful AI agent loops with an earned L1→L3 autonomy ladder, maker/checker verification, a pre-run cost gate, and pluggable engines (Claude, local Ollama, OpenCode, or any CLI). | Shell | Public |
 | [MyMentorAI](https://github.com/SUDARSHANCHAUDHARI/MyMentorAI) | Portfolio-ready API testing project with Postman, Newman, Playwright, DummyJSON, and GitHub Actions. | TypeScript | Public |
