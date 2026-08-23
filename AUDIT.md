@@ -1,22 +1,22 @@
 # AI Projects Category Audit
 
-Audit date: 2026-08-12
+Audit date: 2026-08-23
 
 ## Summary
 
-- Repositories: 80
-- Private: 49
-- Public: 31
+- Repositories: 90
+- Private: 58
+- Public: 32
 - Archived: 0
-- Root README present: 80/80
-- Local repositories with uncommitted changes: 68/80
+- Root README present: 90/90
+- Local repositories with uncommitted changes: 68/90
 
 ## Primary languages
 
 | Language | Repositories |
 |---|---:|
 | TypeScript | 62 |
-| Python | 9 |
+| Python | 19 |
 | JavaScript | 3 |
 | Shell | 3 |
 | Unknown | 2 |
@@ -44,7 +44,7 @@ These repositories had local changes during inventory. The catalog process did n
 - EscalateIQ (3 status entries)
 - FacelessEngine (2 status entries)
 - FlowPilotAI (3 status entries)
-- FoldBackAI (2 status entries)
+- FoldBackAI (1 status entries)
 - FounderOS (7 status entries)
 - FrameGuardAI (3 status entries)
 - ImpactBoardAI (3 status entries)

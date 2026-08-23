@@ -1,18 +1,21 @@
 # AI Projects Catalog
 
-Private umbrella catalog for the **80** repositories in the SudarshanTechLabs **AI Projects** category.
+Private umbrella catalog for the **90** repositories in the SudarshanTechLabs **AI Projects** category.
 
 ## Repositories
 
 | Repository | Description | Primary language | Visibility |
 |---|---|---|---|
 | [ADHDMode](https://github.com/SUDARSHANCHAUDHARI/ADHDMode) | ADHDMode is a task-aware, ADHD-friendly response layer for AI coding agents that makes technical work easier to start, follow, verify, and resume across Claude Code, Codex, Gemini CLI, Copilot, and Cursor. | JavaScript | Public |
+| [ActivationSteer](https://github.com/SUDARSHANCHAUDHARI/ActivationSteer) | Configurable activation-direction research framework for extracting, injecting, sweeping, and evaluating steering vectors in causal language models. | Python | Private |
+| [AgentAblate](https://github.com/SUDARSHANCHAUDHARI/AgentAblate) | Controlled coding-workflow ablation harness grounded in executable fixture repositories and real pytest suites. | Python | Private |
 | [AgentAppClinic](https://github.com/SUDARSHANCHAUDHARI/AgentAppClinic) | Local-first launch-readiness analysis for AI applications | Unknown | Private |
 | [AgentArena](https://github.com/SUDARSHANCHAUDHARI/AgentArena) | AI agent battle + benchmark platform | TypeScript | Private |
 | [AgentFlowStudio](https://github.com/SUDARSHANCHAUDHARI/AgentFlowStudio) | Studio for designing, testing, and refining AI agent workflows, including prompt chains, task routing, tool usage, state handoff, and practical automation patterns. | TypeScript | Private |
 | [AgentSettings](https://github.com/SUDARSHANCHAUDHARI/AgentSettings) | Local-first Claude and Codex configuration workbench | TypeScript | Private |
 | [AICodeReview](https://github.com/SUDARSHANCHAUDHARI/AICodeReview) | AI-assisted code review experiments for finding risky changes, summarizing pull requests, checking implementation quality, and helping developers catch issues before merge. | Shell | Public |
 | [AIOpsBlueprint](https://github.com/SUDARSHANCHAUDHARI/AIOpsBlueprint) | Planning and blueprint repo for AI-assisted operations workflows: incident triage, alert interpretation, runbook automation, reliability checks, and practical AIOps product ideas. | Unknown | Public |
+| [BenchLeak](https://github.com/SUDARSHANCHAUDHARI/BenchLeak) | Research harness for measuring benchmark sensitivity and contamination risk through reviewed semantic-preserving variants. | Python | Private |
 | [Bonsai](https://github.com/SUDARSHANCHAUDHARI/Bonsai) | Bonsai mode for AI agents — forces the smallest solution that works. YAGNI, stdlib first, no unrequested abstractions. Claude Code + Codex. | JavaScript | Public |
 | [CacheFlowAI](https://github.com/SUDARSHANCHAUDHARI/CacheFlowAI) | AI-powered offline caching simulator for digital signage | TypeScript | Private |
 | [CampaignLensAI](https://github.com/SUDARSHANCHAUDHARI/CampaignLensAI) | AI-powered QA checker for digital signage campaigns | TypeScript | Private |
@@ -34,6 +37,9 @@ Private umbrella catalog for the **80** repositories in the SudarshanTechLabs **
 | [HumanDraft](https://github.com/SUDARSHANCHAUDHARI/HumanDraft) | Local-first writing clarity audit that keeps the author in control | TypeScript | Private |
 | [ImpactBoardAI](https://github.com/SUDARSHANCHAUDHARI/ImpactBoardAI) | AI-powered ROI calculator for digital signage investments | TypeScript | Private |
 | [IncidentGridAI](https://github.com/SUDARSHANCHAUDHARI/IncidentGridAI) | AI-powered incident tracker for digital signage networks | TypeScript | Private |
+| [InductionHeadLab](https://github.com/SUDARSHANCHAUDHARI/InductionHeadLab) | Research toolkit for identifying and testing induction heads with attention scores, attribution, and causal ablation. | Python | Private |
+| [IOICircuitLab](https://github.com/SUDARSHANCHAUDHARI/IOICircuitLab) | Activation-patching and causal-ablation workbench for indirect-object identification circuits in language models. | Python | Private |
+| [LLMEvalLab](https://github.com/SUDARSHANCHAUDHARI/LLMEvalLab) | Version-controlled LLM evaluation and regression-testing framework with provider-neutral adapters, graders, caching, and reports. | Python | Private |
 | [LLMShield](https://github.com/SUDARSHANCHAUDHARI/LLMShield) | Security-focused LLM experiments for prompt injection defense, unsafe output filtering, policy checks, and safer AI assistant workflows for developer and automation tools. | TypeScript | Public |
 | [LoadGridAI](https://github.com/SUDARSHANCHAUDHARI/LoadGridAI) | Load testing simulation for digital signage networks | TypeScript | Private |
 | [LogSenseAI](https://github.com/SUDARSHANCHAUDHARI/LogSenseAI) | AI-powered log analyzer for digital signage troubleshooting | TypeScript | Private |
@@ -46,6 +52,7 @@ Private umbrella catalog for the **80** repositories in the SudarshanTechLabs **
 | [MyMentorAI](https://github.com/SUDARSHANCHAUDHARI/MyMentorAI) | Portfolio-ready API testing project with Postman, Newman, Playwright, DummyJSON, and GitHub Actions. | TypeScript | Public |
 | [MyPod](https://github.com/SUDARSHANCHAUDHARI/MyPod) | Runs multiple Claude Code autonomous tasks in parallel, each in its own isolated git worktree | Shell | Public |
 | [MyTesterArmy](https://github.com/SUDARSHANCHAUDHARI/MyTesterArmy) | AI QA agent that clicks through your website like a real human — runs on an API key, your Claude Code/Codex plan, or a local Ollama model. | TypeScript | Public |
+| [NanoGPTSpeedLab](https://github.com/SUDARSHANCHAUDHARI/NanoGPTSpeedLab) | Configuration-driven benchmark for measuring compact GPT training throughput across workloads and optimization settings. | Python | Private |
 | [OfflineProof](https://github.com/SUDARSHANCHAUDHARI/OfflineProof) | Advanced offline reliability certification tool for digital signage | TypeScript | Private |
 | [OmniUIAgents](https://github.com/SUDARSHANCHAUDHARI/OmniUIAgents) | Local multi-agent AI hub — chat via your own API key (Anthropic/OpenAI), keyless local Ollama, or installed CLI agents (Claude Code, Codex, OpenCode). One React renderer, web + Electron desktop. | TypeScript | Public |
 | [OrbiAgents](https://github.com/SUDARSHANCHAUDHARI/OrbiAgents) | OrbiAgents — Multi-agent AI orchestration platform | TypeScript | Public |
@@ -79,6 +86,9 @@ Private umbrella catalog for the **80** repositories in the SudarshanTechLabs **
 | [StudioFlowOS](https://github.com/SUDARSHANCHAUDHARI/StudioFlowOS) | AI operating system for content operations teams | TypeScript | Private |
 | [TeamLensAI](https://github.com/SUDARSHANCHAUDHARI/TeamLensAI) | AI-assisted team insight dashboard concept for understanding collaboration patterns, delivery signals, blockers, and project health without turning team work into noise. | TypeScript | Public |
 | [TemporalThread](https://github.com/SUDARSHANCHAUDHARI/TemporalThread) | Give AI agents a persistent sense of time. | TypeScript | Public |
+| [TinyGPTLab](https://github.com/SUDARSHANCHAUDHARI/TinyGPTLab) | GPT-style byte language model implemented directly in PyTorch for controlled training and generation research. | Python | Private |
+| [TinyScale](https://github.com/SUDARSHANCHAUDHARI/TinyScale) | Configurable GPT scaling-law experiments across model size, compute, training tokens, and validation loss. | Python | Private |
+| [TruthProbe](https://github.com/SUDARSHANCHAUDHARI/TruthProbe) | Research toolkit for testing whether linear probes can predict answer correctness from hidden language-model representations. | Python | Private |
 | [ViewScaleAI](https://github.com/SUDARSHANCHAUDHARI/ViewScaleAI) | AI-powered readability analysis for digital signage content | TypeScript | Private |
 | [VisionPlacementAI](https://github.com/SUDARSHANCHAUDHARI/VisionPlacementAI) | AI-powered screen placement optimizer for digital signage | TypeScript | Private |
 | [VoiceOfIU](https://github.com/SUDARSHANCHAUDHARI/VoiceOfIU) | A local macOS voice assistant — wake word, Whisper STT, Claude/Codex/Ollama as subprocesses (no API keys), streaming TTS, and an audio-reactive orb HUD. Apache-2.0. | Python | Public |
