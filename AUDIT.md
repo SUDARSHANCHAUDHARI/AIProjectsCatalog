@@ -2,6 +2,8 @@
 
 Audit date: 2026-08-23
 
+> **Stale:** this audit is dated 2026-08-23 and has not been regenerated. It counts 90 repositories; README.md now lists 93 (Clipforge, CreatorFlowAI and HeadsUp were added on 2026-10-19), so the figures below are out of date.
+
 ## Summary
 
 - Repositories: 90
