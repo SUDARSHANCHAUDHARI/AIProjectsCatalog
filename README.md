@@ -1,6 +1,6 @@
 # AI Projects Catalog
 
-Private umbrella catalog for the **90** repositories in the SudarshanTechLabs **AI Projects** category.
+Private umbrella catalog for the **93** repositories in the SudarshanTechLabs **AI Projects** category.
 
 ## Repositories
 
@@ -21,7 +21,9 @@ Private umbrella catalog for the **90** repositories in the SudarshanTechLabs **
 | [CampaignLensAI](https://github.com/SUDARSHANCHAUDHARI/CampaignLensAI) | AI-powered QA checker for digital signage campaigns | TypeScript | Private |
 | [ChangeGuardAI](https://github.com/SUDARSHANCHAUDHARI/ChangeGuardAI) | Pull-request risk analyzer — see what changed, what could break, test gaps, and a deterministic risk score before you merge. Local-first CLI with optional AI. | TypeScript | Public |
 | [ClaudeCodeSkillAudit](https://github.com/SUDARSHANCHAUDHARI/ClaudeCodeSkillAudit) | Audit project for Claude Code skill quality: checks activation patterns, instruction clarity, workflow coverage, and reusable skill design so agent workflows stay reliable and maintainable. | Python | Public |
+| [Clipforge](https://github.com/SUDARSHANCHAUDHARI/Clipforge) | Clipforge — desktop screen recorder with automatic cursor-following zoom and framed backgrounds; exports MP4. macOS-first, Electron. (M1, clean-room, MIT) | TypeScript | Private |
 | [Consilience](https://github.com/SUDARSHANCHAUDHARI/Consilience) | Consilience — Interdisciplinary knowledge synthesis and learning app | Python | Public |
+| [CreatorFlowAI](https://github.com/SUDARSHANCHAUDHARI/CreatorFlowAI) | Human-in-the-loop AI YouTube production automation platform | TypeScript | Private |
 | [CurbCut](https://github.com/SUDARSHANCHAUDHARI/CurbCut) | Enforced accessibility context and CI gates for AI-built UIs across web, Jetpack Compose, and SwiftUI. | Python | Public |
 | [DeployCheckAI](https://github.com/SUDARSHANCHAUDHARI/DeployCheckAI) | AI-powered deployment checklist for digital signage installers | TypeScript | Private |
 | [DevCoachAI](https://github.com/SUDARSHANCHAUDHARI/DevCoachAI) | Local-first analyzer for developer AI coding-assistant usage | TypeScript | Public |
@@ -34,6 +36,7 @@ Private umbrella catalog for the **90** repositories in the SudarshanTechLabs **
 | [FoldBackAI](https://github.com/SUDARSHANCHAUDHARI/FoldBackAI) | Lossless context compression for LLM agents — fold it down, fold it back. Compresses tool outputs/logs before the model, prompt-cache-preserving, 39–82% fewer tokens. pip install foldback-ai | Python | Public |
 | [FounderOS](https://github.com/SUDARSHANCHAUDHARI/FounderOS) | Startup factory and reusable AI development system | TypeScript | Private |
 | [FrameGuardAI](https://github.com/SUDARSHANCHAUDHARI/FrameGuardAI) | AI iframe + embed diagnostics platform | TypeScript | Private |
+| [HeadsUp](https://github.com/SUDARSHANCHAUDHARI/HeadsUp) | A floating robot head on your Mac that shows what Claude Code is doing right now. | TypeScript | Public |
 | [HumanDraft](https://github.com/SUDARSHANCHAUDHARI/HumanDraft) | Local-first writing clarity audit that keeps the author in control | TypeScript | Private |
 | [ImpactBoardAI](https://github.com/SUDARSHANCHAUDHARI/ImpactBoardAI) | AI-powered ROI calculator for digital signage investments | TypeScript | Private |
 | [IncidentGridAI](https://github.com/SUDARSHANCHAUDHARI/IncidentGridAI) | AI-powered incident tracker for digital signage networks | TypeScript | Private |
