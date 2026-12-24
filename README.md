@@ -1,6 +1,6 @@
 # AI Projects Catalog
 
-Private umbrella catalog for the **93** repositories in the SudarshanTechLabs **AI Projects** category.
+Private umbrella catalog for the **99** repositories in the SudarshanTechLabs **AI Projects** category.
 
 ## Repositories
 
@@ -15,6 +15,7 @@ Private umbrella catalog for the **93** repositories in the SudarshanTechLabs **
 | [AgentSettings](https://github.com/SUDARSHANCHAUDHARI/AgentSettings) | Local-first Claude and Codex configuration workbench | TypeScript | Private |
 | [AICodeReview](https://github.com/SUDARSHANCHAUDHARI/AICodeReview) | AI-assisted code review experiments for finding risky changes, summarizing pull requests, checking implementation quality, and helping developers catch issues before merge. | Shell | Public |
 | [AIOpsBlueprint](https://github.com/SUDARSHANCHAUDHARI/AIOpsBlueprint) | Planning and blueprint repo for AI-assisted operations workflows: incident triage, alert interpretation, runbook automation, reliability checks, and practical AIOps product ideas. | Unknown | Public |
+| [AnotherMe](https://github.com/SUDARSHANCHAUDHARI/AnotherMe) | A local personal agent that watches your mail and calendar, speaks up only when something needs you, and learns your rules every night. | TypeScript | Private |
 | [BenchLeak](https://github.com/SUDARSHANCHAUDHARI/BenchLeak) | Research harness for measuring benchmark sensitivity and contamination risk through reviewed semantic-preserving variants. | Python | Private |
 | [Bonsai](https://github.com/SUDARSHANCHAUDHARI/Bonsai) | Bonsai mode for AI agents — forces the smallest solution that works. YAGNI, stdlib first, no unrequested abstractions. Claude Code + Codex. | JavaScript | Public |
 | [CacheFlowAI](https://github.com/SUDARSHANCHAUDHARI/CacheFlowAI) | AI-powered offline caching simulator for digital signage | TypeScript | Private |
@@ -35,8 +36,10 @@ Private umbrella catalog for the **93** repositories in the SudarshanTechLabs **
 | [FlowPilotAI](https://github.com/SUDARSHANCHAUDHARI/FlowPilotAI) | AI-powered playlist optimization for digital signage content | TypeScript | Private |
 | [FoldBackAI](https://github.com/SUDARSHANCHAUDHARI/FoldBackAI) | Lossless context compression for LLM agents — fold it down, fold it back. Compresses tool outputs/logs before the model, prompt-cache-preserving, 39–82% fewer tokens. pip install foldback-ai | Python | Public |
 | [FounderOS](https://github.com/SUDARSHANCHAUDHARI/FounderOS) | Startup factory and reusable AI development system | TypeScript | Private |
+| [FrameForge](https://github.com/SUDARSHANCHAUDHARI/FrameForge) | Short videos made entirely in code: scenes are JS draw functions rendered frame by frame to MP4, then measured by code and a fresh reviewer before they ship. No video model. | JavaScript | Private |
 | [FrameGuardAI](https://github.com/SUDARSHANCHAUDHARI/FrameGuardAI) | AI iframe + embed diagnostics platform | TypeScript | Private |
 | [HeadsUp](https://github.com/SUDARSHANCHAUDHARI/HeadsUp) | A floating robot head on your Mac that shows what Claude Code is doing right now. | TypeScript | Public |
+| [HeadsUpIsland](https://github.com/SUDARSHANCHAUDHARI/HeadsUpIsland) | An island in the MacBook notch that shows what Claude Code is doing, and lets you allow or deny what it asks for. | Swift | Private |
 | [HumanDraft](https://github.com/SUDARSHANCHAUDHARI/HumanDraft) | Local-first writing clarity audit that keeps the author in control | TypeScript | Private |
 | [ImpactBoardAI](https://github.com/SUDARSHANCHAUDHARI/ImpactBoardAI) | AI-powered ROI calculator for digital signage investments | TypeScript | Private |
 | [IncidentGridAI](https://github.com/SUDARSHANCHAUDHARI/IncidentGridAI) | AI-powered incident tracker for digital signage networks | TypeScript | Private |
@@ -51,6 +54,7 @@ Private umbrella catalog for the **93** repositories in the SudarshanTechLabs **
 | [MemoryMesh](https://github.com/SUDARSHANCHAUDHARI/MemoryMesh) | Experimental memory layer for AI coding agents and personal knowledge systems, exploring how project notes, decisions, context, and retrieval can connect across tools. | TypeScript | Public |
 | [MergeWarden](https://github.com/SUDARSHANCHAUDHARI/MergeWarden) | Profile-aware GitHub PR housekeeping for Codex and Claude Code with guarded opening and merge policies. | TypeScript | Private |
 | [MockFrameStudio](https://github.com/SUDARSHANCHAUDHARI/MockFrameStudio) | AI-powered mockup generator for digital signage marketing | TypeScript | Private |
+| [MyID10tv](https://github.com/SUDARSHANCHAUDHARI/MyID10tv) | Your TV. Your Rules. — local-first macOS manager and Android TV launcher: read-only ADB inspection, dry-run package plans, and an ad-free TV home screen. | Swift | Private |
 | [MyLoop](https://github.com/SUDARSHANCHAUDHARI/MyLoop) | Runnable Loop Engineering for Claude Code — scheduled, stateful AI agent loops with an earned L1→L3 autonomy ladder, maker/checker verification, a pre-run cost gate, and pluggable engines (Claude, local Ollama, OpenCode, or any CLI). | Shell | Public |
 | [MyMentorAI](https://github.com/SUDARSHANCHAUDHARI/MyMentorAI) | Portfolio-ready API testing project with Postman, Newman, Playwright, DummyJSON, and GitHub Actions. | TypeScript | Public |
 | [MyPod](https://github.com/SUDARSHANCHAUDHARI/MyPod) | Runs multiple Claude Code autonomous tasks in parallel, each in its own isolated git worktree | Shell | Public |
@@ -79,10 +83,12 @@ Private umbrella catalog for the **93** repositories in the SudarshanTechLabs **
 | [RepoFlowAI](https://github.com/SUDARSHANCHAUDHARI/RepoFlowAI) | Repository workflow intelligence project for analyzing codebase activity, review flow, delivery risk, and automation opportunities across GitHub-driven engineering work. | TypeScript | Private |
 | [RepoGuardAI](https://github.com/SUDARSHANCHAUDHARI/RepoGuardAI) | Tool-independent repository audit framework — guides any AI coding agent (Codex, Claude Code, Cursor, Gemini CLI) through a deterministic-first security & code review, with in-house + external scanners and SARIF/JSON/Markdown reports. | JavaScript | Public |
 | [RepoLenAI](https://github.com/SUDARSHANCHAUDHARI/RepoLenAI) | GitHub repository intelligence platform | TypeScript | Private |
+| [SafeTap](https://github.com/SUDARSHANCHAUDHARI/SafeTap) | A safety-first AI agent that drives an Android phone from your Mac over a USB cable. Nothing is installed on the phone. | TypeScript | Public |
 | [SaveMyTerminal](https://github.com/SUDARSHANCHAUDHARI/SaveMyTerminal) | Local, privacy-safe observability for terminal-based AI agents, with a state-reactive Ghostty black-hole shader. | Rust | Public |
 | [SceneFlowStudio](https://github.com/SUDARSHANCHAUDHARI/SceneFlowStudio) | Content simulation tool for digital signage deployments | TypeScript | Private |
 | [ScreenDiffAI](https://github.com/SUDARSHANCHAUDHARI/ScreenDiffAI) | AI-powered screenshot comparison for digital signage QA | TypeScript | Private |
 | [SkillForge](https://github.com/SUDARSHANCHAUDHARI/SkillForge) | CLI tool to audit, analyze, and manage AI prompt skill files — duplicate detection, quality checks, live watching, VS Code + Chrome extensions. | Python | Public |
+| [SkillPilotAI](https://github.com/SUDARSHANCHAUDHARI/SkillPilotAI) | Rank installed AI agent skills against a task, and measure whether that beats the naive approach | Python | Private |
 | [STLProxy](https://github.com/SUDARSHANCHAUDHARI/STLProxy) | AI proxy that routes Claude Code to Gemini, Ollama, or Anthropic providers when quotas change. | Python | Private |
 | [STLSignals](https://github.com/SUDARSHANCHAUDHARI/STLSignals) | Performance benchmarking for digital signage players | TypeScript | Public |
 | [StudioFlowAgentOS](https://github.com/SUDARSHANCHAUDHARI/StudioFlowAgentOS) | Agent workflow operating system concept for creative and software studios, focused on routing tasks, coordinating AI agents, tracking work state, and automating repeatable studio processes. | TypeScript | Public |
