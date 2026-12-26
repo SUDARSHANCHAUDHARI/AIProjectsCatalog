@@ -46,7 +46,7 @@ Private umbrella catalog for the **100** repositories in the SudarshanTechLabs *
 | [IncidentGridAI](https://github.com/SUDARSHANCHAUDHARI/IncidentGridAI) | AI-powered incident tracker for digital signage networks | TypeScript | Private |
 | [InductionHeadLab](https://github.com/SUDARSHANCHAUDHARI/InductionHeadLab) | Research toolkit for identifying and testing induction heads with attention scores, attribution, and causal ablation. | Python | Private |
 | [IOICircuitLab](https://github.com/SUDARSHANCHAUDHARI/IOICircuitLab) | Activation-patching and causal-ablation workbench for indirect-object identification circuits in language models. | Python | Private |
-| [LLMEvalLab](https://github.com/SUDARSHANCHAUDHARI/LLMEvalLab) | Version-controlled LLM evaluation and regression-testing framework with provider-neutral adapters, graders, caching, and reports. | Python | Private |
+| [LLMEvalLab](https://github.com/SUDARSHANCHAUDHARI/LLMEvalLab) | Version-controlled LLM evaluation and regression-testing framework with provider-neutral adapters, graders, caching, and reports. | Python | Public |
 | [LLMShield](https://github.com/SUDARSHANCHAUDHARI/LLMShield) | Security-focused LLM experiments for prompt injection defense, unsafe output filtering, policy checks, and safer AI assistant workflows for developer and automation tools. | TypeScript | Public |
 | [LoadGridAI](https://github.com/SUDARSHANCHAUDHARI/LoadGridAI) | Load testing simulation for digital signage networks | TypeScript | Private |
 | [LogSenseAI](https://github.com/SUDARSHANCHAUDHARI/LogSenseAI) | AI-powered log analyzer for digital signage troubleshooting | TypeScript | Private |
