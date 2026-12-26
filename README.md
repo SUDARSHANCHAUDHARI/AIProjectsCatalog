@@ -1,6 +1,8 @@
 # AI Projects Catalog
 
-Private umbrella catalog for the **100** repositories in the SudarshanTechLabs **AI Projects** category.
+Catalog of the **100** repositories in the SudarshanTechLabs **AI Projects** category.
+
+Links to repositories marked **Private** open only for the owner. Other visitors see GitHub's "404" page.
 
 ## Repositories
 
