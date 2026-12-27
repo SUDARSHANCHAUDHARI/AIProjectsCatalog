@@ -4,14 +4,16 @@ Audit date: 2026-12-25
 
 Visibility updated: 2026-12-26
 
+Repository list updated: 2026-12-27
+
 ## Summary
 
-- Repositories: 100
-- Private: 65
+- Repositories: 99
+- Private: 64
 - Public: 35
 - Archived: 0
-- Root README present: 100/100
-- Local repositories with uncommitted changes: 1/100
+- Root README present: 99/99
+- Local repositories with uncommitted changes: 1/99
 
 ## Primary languages
 
@@ -20,7 +22,7 @@ Visibility updated: 2026-12-26
 | TypeScript | 66 |
 | Python | 20 |
 | JavaScript | 4 |
-| Swift | 4 |
+| Swift | 3 |
 | Shell | 3 |
 | Unknown | 2 |
 | Rust | 1 |

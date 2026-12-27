@@ -1,6 +1,6 @@
 # AI Projects Catalog
 
-Catalog of the **100** repositories in the SudarshanTechLabs **AI Projects** category.
+Catalog of the **99** repositories in the SudarshanTechLabs **AI Projects** category.
 
 Links to repositories marked **Private** open only for the owner. Other visitors see GitHub's "404" page.
 
@@ -40,7 +40,6 @@ Links to repositories marked **Private** open only for the owner. Other visitors
 | [FounderOS](https://github.com/SUDARSHANCHAUDHARI/FounderOS) | Startup factory and reusable AI development system | TypeScript | Private |
 | [FrameForge](https://github.com/SUDARSHANCHAUDHARI/FrameForge) | Short videos made entirely in code: scenes are JS draw functions rendered frame by frame to MP4, then measured by code and a fresh reviewer before they ship. No video model. | JavaScript | Private |
 | [FrameGuardAI](https://github.com/SUDARSHANCHAUDHARI/FrameGuardAI) | AI iframe + embed diagnostics platform | TypeScript | Private |
-| [GhostDrive](https://github.com/SUDARSHANCHAUDHARI/GhostDrive) | Encrypted cloud drive for the Mac on your own storage bucket | Swift | Private |
 | [HeadsUp](https://github.com/SUDARSHANCHAUDHARI/HeadsUp) | A floating robot head on your Mac that shows what Claude Code is doing right now. | Swift | Public |
 | [HeadsUpIsland](https://github.com/SUDARSHANCHAUDHARI/HeadsUpIsland) | An island in the MacBook notch that shows what Claude Code is doing, and lets you allow or deny what it asks for. | Swift | Private |
 | [HumanDraft](https://github.com/SUDARSHANCHAUDHARI/HumanDraft) | Local-first writing clarity audit that keeps the author in control | TypeScript | Private |
